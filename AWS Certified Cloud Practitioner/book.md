@@ -31,7 +31,7 @@ aws configure
 	- IAM Access Advisor ( user level)
 
 
-2- EC2 [Elastic compute cloud]
+# 2- EC2 [Elastic compute cloud]
 	* renting a vm
 	* storing data on vm [EBS]
 	* DISTRIBUTING LOAD ACRESS VM [ELB]
