@@ -32,10 +32,10 @@ aws configure
 
 
 2- EC2 [Elastic compute cloud]
-	- renting a vm
-	- storing data on vm [EBS]
-	- DISTRIBUTING LOAD ACRESS VM [ELB]
-	- scaling the service using [ASG]
+	* renting a vm
+	* storing data on vm [EBS]
+	* DISTRIBUTING LOAD ACRESS VM [ELB]
+	* scaling the service using [ASG]
 
 	* OS , CPU , RAM , 
 	* Network attached EBS/NFS
