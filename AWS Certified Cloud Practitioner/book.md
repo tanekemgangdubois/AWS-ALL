@@ -13,11 +13,11 @@ add permissions:
 
 	- create inline policy
 
-# aws access keys , CLI , SDK
+## aws access keys , CLI , SDK
 aws configure
 	aws iam list-users
 
-# IAM roles for AWS Services
+## IAM roles for AWS Services
 	- aws services
 		* role for ec2
 			# addpermissions : IAMReadOnlyAccess [allow ec2 to read what is in iam]
@@ -26,7 +26,7 @@ aws configure
 	- SAML 2.0 federation	
 	- custom trust policy
 
-# IAM security tools:
+## IAM security tools:
 	- IAM credentials report (account level)
 	- IAM Access Advisor ( user level)
 
