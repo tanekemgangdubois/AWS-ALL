@@ -30,3 +30,8 @@
             terraform version
             terragrunt --version
             code --version
+
+# Step 5 — Configure your local Git identity
+
+# Step 6 — Configure AWS authentication
+<img width="630" height="398" alt="image" src="https://github.com/user-attachments/assets/099f7198-8696-42e2-9918-c712351bfe95" />
