@@ -12,3 +12,21 @@
 # Step 3 — Create two GitLab repositories
     Inside your new group, select New project → Create blank project.
 <img width="663" height="226" alt="image" src="https://github.com/user-attachments/assets/8475af07-da2b-4b7d-aaa9-de1c41421954" />
+
+# Step 4 — Install the required tools on Windows
+        1-  Install Git
+            winget install --id Git.Git -e
+        2- Install AWS CLI
+            winget install --id Amazon.AWSCLI -e
+        3- Install Terraform
+            winget install --id Hashicorp.Terraform -e
+        4- Install Terragrunt
+            winget search terragrunt
+        5- Install Visual Studio Code
+            winget install --id Microsoft.VisualStudioCode -e
+        6- Verify all installations
+            git --version
+            aws --version
+            terraform version
+            terragrunt --version
+            code --version
