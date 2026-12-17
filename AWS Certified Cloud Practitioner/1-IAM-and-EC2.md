@@ -53,3 +53,9 @@ aws configure
 	systemctl start httpd
 	systemctl enable httpd
 	echo "<h1>Hello World from $(hostname -f)</h1>" > /var/www/html/index.html
+
+## SECURITY GROUP
+	outside of EC2
+	contain ALLOW rules
+	SSH  22 IP@
+	HTTP 80 0.0.0.0/0
