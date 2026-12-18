@@ -32,6 +32,18 @@
             code --version
 
 # Step 5 — Configure your local Git identity
-
+    git config --global user.name "DuboisJou"
+    git config --global user.email "tanekemgangdubois@gmail.com"
+    git config --global init.defaultBranch main
+    git config --global --list
+    Use the same email address you registered with GitLab.
 # Step 6 — Configure AWS authentication
 <img width="630" height="398" alt="image" src="https://github.com/user-attachments/assets/099f7198-8696-42e2-9918-c712351bfe95" />
+    If you already have AWS CLI configured, run:
+        aws sts get-caller-identity
+    If you have IAM Identity Center configured, use:
+        aws configure sso --profile aws-lab
+    Then:
+        aws sso login --profile aws-lab
+        aws sts get-caller-identity --profile aws-lab
+    
