@@ -167,3 +167,40 @@
 
 ### 6. Verify the attached policy
       aws iam list-attached-role-policies --role-name gitlab-terragrunt-dev-role
+
+### Configure GitLab variables
+        Open your infra-live repository
+        Navigate to Settings → CI/CD → Variables → Expand → Add variable.
+        Key	                Value
+        AWS_ROLE_ARN	    arn:aws:iam::640906382110:role/gitlab-terragrunt-dev-role
+        AWS_DEFAULT_REGION	us-east-2
+        AWS_ACCOUNT_ID	    640906382110
+<img width="710" height="327" alt="image" src="https://github.com/user-attachments/assets/519717d2-ed9d-495b-ad9d-8c815d6d907e" />
+
+### Allow access to the private module repository
+        Open your infra-modules repository.
+        Navigate to:
+        Settings → CI/CD → Job token permissions → CI/CD job token allowlist → Add
+        Add this project: aws-platform-lab/infra-live
+        Select the project and save.
+        This allows authorized GitLab jobs to download our private Terraform modules using CI_JOB_TOKEN.
+<img width="796" height="534" alt="image" src="https://github.com/user-attachments/assets/3a238f7f-bff7-4b07-b8d4-ce2305ceb19f" />
+
+        vpc
+        terragrunt plan
+        Plan: 13 to add, 0 to change, 0 to destroy.
+
+### GitLab configuration
+<img width="775" height="287" alt="image" src="https://github.com/user-attachments/assets/4c2d479b-3133-4971-b403-cabad11b48c8" />
+<img width="806" height="469" alt="image" src="https://github.com/user-attachments/assets/1de7df86-890c-4ffd-a3c9-fef88a491ced" />
+<img width="806" height="603" alt="image" src="https://github.com/user-attachments/assets/aba4d87b-9de2-47a0-afd2-0754aacb92e2" />
+
+        :\DevOps\aws-platform-lab\infra-live>
+        Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+        .\scripts\init-gitlab-pipeline.ps1 -Force
+        git add .gitlab-ci.yml .gitlab scripts
+        git status
+        git commit -m "Implement modular Terragrunt GitLab CI/CD pipeline"
+        git push origin main
+
+<img width="793" height="613" alt="image" src="https://github.com/user-attachments/assets/1cee82e4-c274-4ffd-b021-8875ae82b44e" />
