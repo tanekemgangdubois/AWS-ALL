@@ -59,3 +59,24 @@ aws configure
 	contain ALLOW rules
 	SSH  22 IP@
 	HTTP 80 0.0.0.0/0
+## ssh , EC2 instanceConnect
+
+## EC2 INSTANCE ROLES DEMO
+	aws --version
+	aws iam list-users
+	we dont want to do aws configure
+	create iam/roles/IAMReadOnlyAccess
+	instance/action/security/Modify IAM role
+
+## EC2 INSTANCE PURCHASING OPTIONS
+	1-on-demand                                        (short term)
+	2-reserved (1 & 3 years)						   (think database you can buy and sell) 72% discount
+		reserved instances
+		convertible reserved instances					(can change ec2 type, family, os , scope and tenancy) 66% discount
+	3-saving plans										(certain type of usage 10$/hr for 1 or 3 years)
+	4-spot instance										(lose at anytime) 90% discount
+	5-dedicated hosts									(physical server) most expensivie
+	6-dedicated instances								(instance dedicated to you but share hardware with other instance in same account)
+
+##  Shared responsability model for ec2
+	
