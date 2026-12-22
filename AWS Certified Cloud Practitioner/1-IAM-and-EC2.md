@@ -1,3 +1,15 @@
+# practices Hands on
+	1- IAM USERS AND GROUPS 
+	2- IAM POLICIES
+	3- IAM MFA
+	4- AWS CLI
+	5- IAM ROLES
+	6- IAM SECURITY TOOLS
+	7- CREATE EC2 INSTANCE WITH USER DATA TO HOST WEBSITE
+	8- SECURITY GROUPS
+	9- EBS 
+	10- EBS SNAPSHOTS
+	11- AMI
 # 1-IAM identity and access management
 users and groups
 
@@ -92,6 +104,52 @@ aws configure
 		by default only root EBS volume is deleted on termination
 		any other is not deleted on termination
 		
-	2-
+	2- EC2 instance store
+		high performance
+		ephermeral
+
+	3- EFS (Elastic file System)
+		managed NFS (network file system)
+		can be mounted on 100s of EC2
+		work for linux machine in multi AZ
+		highly available , scalable , expensive
+			1- EFS infrequent Access 92% 
+<img width="573" height="300" alt="image" src="https://github.com/user-attachments/assets/b9cf6590-7c57-4dde-bb2d-1085df8bb30a" />
+<img width="345" height="486" alt="image" src="https://github.com/user-attachments/assets/4498d4e4-67d4-44d9-92d8-4ac63cc6c800" />
+
+	4- FSX file server
+		work for windows
+		support SMB protocol and windows NTFS
+
+	5- FSX for lustre (linux)
+		high performance computing
+<img width="795" height="276" alt="image" src="https://github.com/user-attachments/assets/6bf15960-5482-40e7-8d4a-e5a75446d3af" />
+
+## AMI (amazon machine image)
+	customization of an ec2 instance
+
+	launch an ec2:
+	#!/bin/bash
+	# Use this for your user data (script from top to bottom)
+	# install httpd (Linux 2 version)
+	yum update -y
+	yum install -y httpd
+	systemctl start httpd
+	systemctl enable httpd
+
+	image and template/create image
+	launch new ec2 , we dont need to install httpd no more
+	#!/bin/bash
+	# Use this for your user data (script from top to bottom)
+	# install httpd (Linux 2 version)
+	
+	echo "<h1>Hello World from $(hostname -f)</h1>" > /var/www/html/index.html
+
+## EC2 IMAGE BUILDER
+	used to automate the creation of VM or container images
+	can be run on a schedule
+<img width="1065" height="283" alt="image" src="https://github.com/user-attachments/assets/aa44bb42-03cd-46f4-810a-ae0353bc56af" />
+
+	
 		
 	
