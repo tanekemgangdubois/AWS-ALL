@@ -79,4 +79,19 @@ aws configure
 	6-dedicated instances								(instance dedicated to you but share hardware with other instance in same account)
 
 ##  Shared responsability model for ec2
+
+## EC2 INSTANCE STORAGE
+	1-EBS elastic bloc store (network drive )
+		you can attach to the instance while they run
+		persist data even after their termination
+		bound to a specific zone
+		easy to detach and attach to another one quickly
+		to move to another zone need snapshot
+			1- EBS Snapshot archive 24 to 72 for restoring
+			2- Recycle Bin (setup rules to retain deleted snapshot, 1 day to 1 year)
+		by default only root EBS volume is deleted on termination
+		any other is not deleted on termination
+		
+	2-
+		
 	
