@@ -5,15 +5,15 @@
 
 
 ## SCALABILITY
-  1- vertical 
-      non distributed system
-      increase instance size scale up/down
-  2- horizontal (elasticity)
-      distributed system
-      scale out/in
-      increase number of instances
-        - autoscaling group
-        - load balancer
+    1- vertical 
+        non distributed system
+        increase instance size scale up/down
+    2- horizontal (elasticity)
+        distributed system
+        scale out/in
+        increase number of instances
+          - autoscaling group
+          - load balancer
         
 
 ## HIGH AVAILABILITY
