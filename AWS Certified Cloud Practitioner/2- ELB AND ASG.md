@@ -1,7 +1,7 @@
 # practice
-  1- application load balancing
-  2- auto scaling group
-  3- 
+    1- application load balancing
+    2- auto scaling group
+    3- 
 
 
 ## SCALABILITY
